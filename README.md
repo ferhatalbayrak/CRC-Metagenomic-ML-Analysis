@@ -13,7 +13,9 @@ Critical Biomarkers: Enterococcus and Firmicutes were identified as the most imp
 
 # Repository Content
 /Dataset: Normalized metagenomic abundance data (anonymized).
+
 /Scripts: Python scripts used for LOOCV, Grid Search, and Feature Elimination.
+
 /Supplementary Materials: (Detailed Appendix-1) Full performance metrics including AUC-ROC, Sensitivity, Specificity, and Confusion Matrices for all steps (Step 1 to Step 5).
 
 # Methodology
