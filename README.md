@@ -16,7 +16,7 @@ Critical Biomarkers: Enterococcus and Firmicutes were identified as the most imp
 
 /Scripts: Python scripts used for LOOCV, Grid Search, and Feature Elimination.
 
-/Supplementary Materials: (Detailed Appendix-1) Full performance metrics including AUC-ROC, Sensitivity, Specificity, and Confusion Matrices for all steps (Step 1 to Step 5).
+/Supplementary Materials: Detailed Full performance metrics including AUC, Confidence Intervals (95% for F1-Score), Sensitivity, Specificity, Confusion Matrices and Parameters for MLP for all steps (Step 1 to Step 5).
 
 # Methodology
 The analysis follows an iterative process where features like Faecalibacterium, Age, and Enterobacteriaceae were excluded to reduce noise and prevent overfitting, leading to a refined set of 5-6 core biomarkers.
